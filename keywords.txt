@@ -1,0 +1,8 @@
+home
+user
+calendar
+search
+arrow left
+notification
+clock-03
+alarm-clock-off

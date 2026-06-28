@@ -1,0 +1,8 @@
+home:<HugeiconsIcon icon={Home01Icon} />
+user:<HugeiconsIcon icon={UserIcon} />
+calendar:<HugeiconsIcon icon={Calendar03Icon} />
+search:<HugeiconsIcon icon={Search01Icon} />
+arrow left:<HugeiconsIcon icon={ArrowLeft02Icon} />
+notification:<HugeiconsIcon icon={Notification01Icon} />
+clock-03:<HugeiconsIcon icon={Clock03Icon} />
+alarm-clock-off:<HugeiconsIcon icon={AlarmClockOffIcon} />
